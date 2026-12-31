@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "Database Optimization: 7 SQL Query Tips, Tested Before and After — Reproducible Benchmark (sql-query-optimization-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/sql-query-optimization-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/data/sql-query-optimization-2026-faster-database-performance"
+license: MIT
+date-released: "2026-12-31"
+preferred-citation:
+  type: article
+  title: "Database Optimization: 7 SQL Query Tips, Tested Before and After"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  issn: "3057-7128"
+  year: 2026
+  month: 3
+  url: "https://www.alekseialeinikov.com/en/blog/topics/data/sql-query-optimization-2026-faster-database-performance"

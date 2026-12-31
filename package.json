@@ -1,0 +1,13 @@
+{
+  "name": "sql-query-optimization-benchmark",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "up": "node src/docker.mjs up",
+    "down": "node src/docker.mjs down",
+    "load": "node src/load.mjs",
+    "bench": "node src/bench.mjs"
+  },
+  "dependencies": { "pg": "8.23.1" }
+}
